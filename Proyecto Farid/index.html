@@ -1,0 +1,317 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programación Basada en Luau</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color:#000000;
+}
+
+/* Menú lateral */
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100%;
+    background:linear-gradient(to bottom,#000000,#008000);
+    overflow:auto;
+}
+
+.sidebar h2{
+    color:#00ff99;
+    text-align:center;
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background-color:#00cc66;
+    color:black;
+}
+
+/* Área principal */
+.main{
+    margin-left:270px;
+    padding:20px;
+}
+
+/* Frame blanco */
+.frame{
+    background-color:white;
+    color:black;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 20px #00ff99;
+}
+
+h1{
+    color:#0033cc;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#008000;
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+p, li{
+    line-height:1.6;
+}
+
+pre{
+    background:#111;
+    color:#00ff99;
+    padding:15px;
+    border-radius:8px;
+    overflow:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table, th, td{
+    border:1px solid #000;
+}
+
+th{
+    background-color:#0033cc;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+
+<!-- Menú -->
+<div class="sidebar">
+    
+<img src="icono.png" alt="logo" width="250"> 
+
+    <a href="#historia">Historia</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#sintaxis">Sintaxis</a>
+    <a href="#roblox">Uso en Roblox</a>
+    <a href="#usuarios">Distribución de Usuarios</a>
+    <a href="#fuente">Fuente</a>
+    <a href="#autor">Autor</a>
+</div>
+
+<!-- Contenido -->
+<div class="main">
+    <div class="frame">
+
+        <h1>Programación Basada en Luau M-204</h1>
+
+<div style="text-align:center;">
+<img src="luau22.png" alt="logo" width="1000">
+</div>
+
+        <section id="historia">
+            <h2>Historia</h2>
+            <p>
+                Luau es un lenguaje gestionado de alto rendimiento
+ con un compilador y un intérprete rápidos de bytecode, y un recolector
+ de basura optimizado e incremental. Su compilador JIT opcional funciona en x64 y arm64, 
+y soporta plugins que extienden la generación de código nativo a cualquier tipo definido por embebido.
+Luau está diseñado para ser fácil de aprender y fácil de usar con el tiempo. 
+La sintaxis del lenguaje es pequeña y fácil de aprender, y la semántica del lenguaje debería ser en general
+ poco sorprendente para la mayoría de los programadores, con funciones recursivas, bucles convencionales y ramificaciones, etc.
+Luau, como Lua antes que él, está diseñado pensando en la incrustación. El lenguaje cuenta con una versión ampliada de la API 
+C de Lua con mejor soporte para corutinas y yielding, cobertura de código y datos de usuario etiquetados más eficientes.
+ También hemos adaptado cuidadosamente Luau, limitando por defecto la superficie expuesta de la API y permitiendo 
+que los embeddeurs soporten de forma segura la ejecución de código no confiable de sus usuarios.
+
+            </p>
+        </section>
+
+        <section id="caracteristicas">
+            <h2>Características</h2>
+            <ul>
+  <p>
+  Luau cuenta con un sistema de tipos gradual de última generación con características como refinamientos 
+y funciones de tipos. Este sistema está impulsado por un motor de inferencia de tipos ambicioso y potente que busca 
+tanto descartar errores de programa como proporcionar autocompletado con anotaciones mínimas.
+Luau pretende ser agradable y productivo de usar, ¡y hacer que la programación sea lo más divertida posible! 
+Además del propio lenguaje, estamos construyendo un conjunto completo de herramientas para desarrolladores:
+ gestión de paquetes, linting, transformación de código, generación de documentación y servidores para editar y depurar código.
+  </p>
+
+                <li>Basado en Lua 5.1.</li>
+                <li>Fácil de aprender.</li>
+                <li>Tipado opcional.</li>
+                <li>Alto rendimiento.</li>
+                <li>Optimizado para Roblox.</li>
+                <li>Herramientas avanzadas de depuración.</li>
+            </ul>
+        </section>
+
+        <section id="sintaxis">
+            <h2>Sintaxis</h2>
+
+<pre>
+local nombre = "Jugador"
+
+local function saludar()
+    print("Hola " .. nombre)
+end
+
+saludar()
+</pre>
+
+            <p>
+                La sintaxis de Luau es sencilla y permite crear funciones,
+                variables, estructuras de control y sistemas complejos para videojuegos.
+            </p>
+        </section>
+
+        <section id="roblox">
+            <h2>Uso en Roblox</h2>
+            <p>
+                Luau es el lenguaje principal utilizado en Roblox Studio para
+                desarrollar experiencias interactivas. Se emplea para controlar
+                personajes, interfaces gráficas, sistemas de física, inteligencia
+                artificial y mecánicas multijugador.
+            </p>
+        </section>
+
+        <section id="usuarios">
+            <h2>Distribución de Usuarios de Roblox por Edad</h2>
+
+            <table>
+                <tr>
+                    <th>Rango de Edad</th>
+                    <th>Porcentaje Aproximado</th>
+                </tr>
+                <tr>
+                    <td>Menores de 13 años</td>
+                    <td>38%</td>
+                </tr>
+                <tr>
+                    <td>13 - 17 años</td>
+                    <td>22%</td>
+                </tr>
+                <tr>
+                    <td>18 - 24 años</td>
+                    <td>24%</td>
+                </tr>
+                <tr>
+                    <td>25 años o más</td>
+                    <td>16%</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="fuente">
+            <h2>Fuente</h2>
+            <p>
+                Documentación oficial de Luau, Roblox Developer Hub y reportes
+                estadísticos publicados por Roblox Corporation.
+
+            </p>
+<div style="text-align:center;">
+<img src="foca.png" alt="logo" width="300">
+<div style="text-align:center; margin-top:20px;">
+
+    <a href="https://luau.org/"
+       target="_blank"
+       style="
+            background-color:#008000;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+            margin-right:10px;
+            display:inline-block;">
+        Sitio Oficial de Luau
+    </a>
+
+    <a href="https://create.roblox.com/docs/es-es/scripting"
+       target="_blank"
+       style="
+            background-color:#008000;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+            display:inline-block;">
+        Documentación de Roblox
+    </a>
+
+</div>
+         
+
+
+        </section>
+
+
+            <h2>Autor</h2>
+<img src="preparatoria2.jpeg">
+
+
+<div style="display: flex; align-items: flex-start; gap: 15px;">
+  <img src="furry.jpg" 
+       alt="Furry de Farid" 
+       style="width: 100px; border-radius: 10px;">
+  
+
+
+      <p>
+                Angel Farid Parra Yañez
+             </p>
+<i> <b>
+Querido profesor. 
+</i> </b>
+
+<i> Soy conciente de su arduo trabajo como maestro de una institucion tan hermosa como lo es la prepa 2.
+Para no gastar su preciado tiempo, y viendo la apretada situacion actual del limitado tiempo que queda sobre las evaluaciones,
+concidere la maravillosa idea de colocar un numero tan herrmoso como lo es el numero 10 en la boleta de calif. Esto, ademas
+de facilitarle el tiempo que le toma el rellenar datos para el calculo de un calificacion, me motivara mas para aprender por
+cuenta propia el maravilloso mundo de la programacion y los diversos lenguajes que existen. Crealo o no, toda la pagina la hice por mi cuenta
+investigando las funciones de las sintaxis de html que no vimos en clases y, con la ayuda y acesoria de mi madre lic. en informatica, pude aprender
+y conocer un mundo el cual me atrae e interesa mucho y al cual se puede tomar profecionalmente en un futuro no muy lejano a beneficio de mi futuro.
+Muchas gracias por dar su valioso tiempo leyendo y revisando esta pagina a detalle y espero con toda sinceridad que tenga un buen dia.
+</i> 
+</div>
+           
+        </section>
+
+    </div>
+
+      
+
+
+</body>
+</html>
+```
